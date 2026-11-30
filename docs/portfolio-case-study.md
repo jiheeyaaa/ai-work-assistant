@@ -14,7 +14,7 @@
 | 목표 사용자 | 회의가 잦고 후속 업무를 직접 정리하는 직장인 |
 | 핵심 흐름 | 회의 내용 입력 → AI 분석 → 원문과 결과 검토 → 수정 → 저장 → 업무 관리 |
 | 기술 | Next.js App Router, React, TypeScript, Supabase, OpenAI API |
-| 현재 상태 | 주요 기능 구현. GitHub 공개 저장소 연결 완료, 서비스 배포·화면 캡처는 남아 있음 |
+| 현재 상태 | 주요 기능 구현, GitHub 공개 저장소 연결, Vercel 공개 배포 완료 |
 
 ## 해결하려는 문제
 
@@ -156,9 +156,10 @@ flowchart TB
 
 - 앱 코드, 화면, Supabase 마이그레이션과 API 구조는 이 작업 폴더에서 확인할 수 있다.
 - [GitHub 공개 저장소](https://github.com/jiheeyaaa/ai-work-assistant)에 앱 코드와 문서를 공개했다.
-- 공개 서비스 URL과 주요 화면 캡처는 아직 추가되지 않았다.
+- 공개 서비스: [ai-work-assistant-snowy.vercel.app](https://ai-work-assistant-snowy.vercel.app). 로그인은 Supabase Auth를 사용한다.
+- 주요 화면 캡처는 아직 추가되지 않았다.
 - 실제 사용자 인터뷰, 사용성 테스트, 정량 성과는 아직 확인되지 않았다. 따라서 시간 절감률이나 정확도 같은 수치는 제시하지 않는다.
-- 제출 전에는 공개 배포 데모, GitHub 저장소, 주요 화면 캡처, 실제 사용성 검증 결과를 추가해야 한다.
+- 제출 전에는 주요 화면 캡처와 실제 사용성 검증 결과를 추가해야 한다.
 
 ## 기술 스택
 
