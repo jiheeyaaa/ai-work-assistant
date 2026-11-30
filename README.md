@@ -2,6 +2,8 @@
 
 회의 메모와 텍스트 회의록을 요약·결정사항·실행 업무로 구조화하고, 사용자가 원문과 비교해 수정한 뒤 저장하도록 돕는 AI 업무 도구입니다.
 
+**GitHub:** [jiheeyaaa/ai-work-assistant](https://github.com/jiheeyaaa/ai-work-assistant)
+
 ## 서비스 흐름
 
 ```mermaid
