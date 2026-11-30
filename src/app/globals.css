@@ -16,7 +16,7 @@ button,input,textarea{font:inherit}
 .profile-copy{display:grid;gap:3px;font-size:12px;flex:1;min-width:0}.profile-copy strong{color:#fff;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.profile-copy small{color:#94a3b8}
 .sign-out-button{flex:0 0 auto;white-space:nowrap}
 .main-content{width:calc(100% - 240px);margin-left:240px;padding:40px;min-width:0}
-.page-stack{max-width:1240px;min-width:0;margin:0 auto;display:grid;gap:26px}
+.page-stack{max-width:1240px;min-width:0;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
 .page-narrow{max-width:880px;margin-left:max(0px,calc((100% - 1240px)/2))}
 .page-header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:2px}
 .eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--blue);margin:0 0 8px}
@@ -323,3 +323,143 @@ h3{font-size:16px;margin:0;font-weight:600}
 @media(max-width:850px){.review-task{grid-template-columns:1fr 1fr}.analysis-review-heading{flex-direction:column}}
 @media(max-width:720px){.analysis-exit-panel{align-items:flex-start;flex-direction:column;padding:16px}.analysis-task-heading{align-items:flex-start;padding:18px 16px 12px}.analysis-note{margin:0 16px;align-items:flex-start}.analysis-task-card>.analysis-caption{margin:8px 16px 14px}.analysis-task-table{min-width:700px}.analysis-task-table th:first-child,.analysis-task-table td:first-child{padding-left:16px}.analysis-save-row{align-items:stretch;flex-direction:column}.analysis-save-row .analysis-caption{text-align:left}.analysis-save-row .button{width:100%}.analysis-result-card{padding:18px}.analysis-source-card{padding:16px}}
 @media(max-width:720px){.meeting-form{max-width:none}.meeting-submit-row{align-items:stretch;flex-direction:column}.submit-hint{text-align:left}.meeting-submit-row .analyze-actions{width:100%}.meeting-submit-row .analyze-actions .button{width:auto;flex:1}}
+
+/* Responsive layout refinements shared by every screen. */
+html,body{width:100%;overflow-x:hidden}
+.app-shell,.main-content,.page-stack,.panel,.meeting-form,.analysis-review,.auth-main{min-width:0}
+.page-header>div,.analysis-task-title,.analysis-source-heading,.meeting-task-toolbar>div{min-width:0}
+.page-header h1,.analysis-result-header h1,.meeting-detail-header h1{overflow-wrap:anywhere}
+.table-scroll,.analysis-table-scroll{max-width:100%;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.table-scroll:focus-visible,.analysis-table-scroll:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
+.dashboard-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dashboard-page>.page-header,.dashboard-page>.dashboard-stats,.dashboard-page>.dashboard-recent{width:100%;min-width:0}
+.dashboard-page .dashboard-recent{min-width:0}
+.dashboard-page .panel.table-scroll{display:block;width:100%;min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y}
+.dashboard-page .task-list-table{min-width:900px}
+
+@media(max-width:950px){
+  .main-content{padding:30px 24px}
+  .page-stack,.dashboard-page,.new-meeting-page{gap:24px}
+  .dashboard-stats{gap:14px}
+  .dashboard-stats .stat-card{height:auto;min-height:104px;padding:18px;gap:12px}
+  .dashboard-stats .stat-icon{width:42px;height:42px}
+  .tasks-toolbar{flex-wrap:wrap}
+  .meeting-task-toolbar{flex-wrap:wrap}
+  .meeting-task-toolbar-actions{flex-wrap:wrap}
+  .analysis-task-heading{flex-wrap:wrap}
+  .analysis-exit-panel{flex-wrap:wrap}
+}
+
+@media(max-width:850px){
+  .dashboard-stats{grid-template-columns:minmax(0,1fr)}
+}
+
+@media(max-width:720px){
+  .app-shell{display:block}
+  .sidebar{position:relative;inset:auto;width:100%;height:auto;max-height:none;overflow:visible;padding:14px 16px 12px}
+  .brand{padding:0 2px 12px;gap:9px}
+  .sidebar-nav{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;padding:0 0 2px;scrollbar-width:thin}
+  .nav-item{height:40px;flex:0 0 auto;justify-content:center;padding:0 12px;white-space:nowrap}
+  .nav-icon{display:none}
+  .sidebar-bottom{display:flex;align-items:center;margin-top:10px;padding:10px 2px 0;gap:10px}
+  .profile-copy{flex:1;min-width:0}
+  .profile-copy strong{max-width:100%}
+  .sign-out-button{padding:7px 9px}
+  .main-content{width:100%;margin:0;padding:24px 16px 36px}
+  .page-stack,.dashboard-page,.new-meeting-page{gap:20px}
+  .page-header{align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .page-header>div{flex:1 1 100%;}
+  .page-header>.button{width:auto;height:40px;padding:0 14px;font-size:13px}
+  .page-header>.button span{font-size:inherit}
+  h1{font-size:22px;line-height:1.3}
+  .muted{overflow-wrap:anywhere}
+  .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .dashboard-stats{grid-template-columns:minmax(0,1fr)}
+  .dashboard-stats .stat-card{min-height:92px;padding:14px 12px;gap:10px}
+  .dashboard-stats .stat-icon{width:38px;height:38px;flex:none}
+  .dashboard-stats .stat-card strong{font-size:24px;line-height:30px}
+  .dashboard-stats .stat-card p{font-size:12px;line-height:17px;overflow-wrap:anywhere}
+  .dashboard-empty-card{min-height:230px;padding:40px 18px}
+  .panel-heading{align-items:flex-start;flex-wrap:wrap;gap:12px;padding:16px}
+  .panel-heading>div:first-child{min-width:0;max-width:100%}
+  .text-link{white-space:normal}
+  .sort-control{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+  .sort-control button{flex:0 0 auto;white-space:nowrap}
+  .data-table{min-width:850px}
+  .task-list-table{min-width:760px}
+  .tasks-card{overflow:hidden}
+  .tasks-toolbar{align-items:stretch;flex-direction:column;gap:10px;padding:14px 16px}
+  .tasks-toolbar h2{font-size:18px}
+  .tasks-toolbar .sort-control{width:100%;flex:none}
+  .tasks-footer{align-items:flex-start;flex-direction:column;gap:10px;padding:12px 16px}
+  .pagination{max-width:100%;flex-wrap:wrap;gap:6px}
+  .pagination .pagination-arrow,.pagination .pagination-number{flex:0 0 32px}
+  .task-saved-toast{right:16px;bottom:16px;left:16px;justify-content:center}
+  .meeting-detail-card{padding:18px}
+  .meeting-detail-header{flex-wrap:nowrap}
+  .meeting-detail-header>div{flex:1 1 auto}
+  .meeting-detail-header .meeting-delete-button{flex:0 0 auto;width:auto;height:auto;min-height:36px;padding:0 10px;font-size:12px}
+  .meeting-detail-header h1{font-size:20px}
+  .meeting-task-toolbar{align-items:stretch;flex-direction:column;padding:14px 16px;gap:10px}
+  .meeting-task-toolbar-actions{width:100%;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .meeting-task-toolbar-actions .button{flex:none}
+  .meeting-task-hint{flex:1 1 100%;line-height:1.5}
+  .meeting-detail-table{min-width:760px}
+  .meeting-detail-table th:first-child,.meeting-detail-table td:first-child{padding-left:16px!important}
+  .meeting-back-link{margin-bottom:8px}
+  .meeting-form{max-width:none;gap:20px}
+  .meeting-field-meta{align-items:flex-start;flex-wrap:wrap;gap:4px 12px}
+  .meeting-field-meta .character-count{margin-left:auto}
+  .upload-dropzone{min-height:145px;padding:20px 14px}
+  .attached-file{align-items:flex-start;flex-wrap:wrap;padding:12px}
+  .file-copy{flex:1 1 calc(100% - 52px)}
+  .file-remove{margin-left:48px}
+  .meeting-submit-row{align-items:stretch;flex-direction:column;gap:10px}
+  .submit-hint{text-align:left}
+  .meeting-submit-row .analyze-actions{width:100%;gap:8px}
+  .meeting-submit-row .analyze-actions .button{width:auto;flex:1}
+  .new-meeting-title-row{max-width:100%}
+  .analysis-help-tooltip{width:min(300px,calc(100vw - 40px));max-width:calc(100vw - 40px);left:0}
+  .analysis-review{gap:16px}
+  .analysis-result-header h1{font-size:22px}
+  .analysis-exit-panel{align-items:flex-start;flex-direction:column;padding:14px 16px;gap:8px}
+  .analysis-exit-copy{min-width:0}
+  .analysis-task-heading{align-items:flex-start;flex-direction:column;padding:16px 16px 12px;gap:10px}
+  .analysis-task-title{flex-wrap:wrap;gap:8px}
+  .analysis-task-heading>.button{width:100%}
+  .analysis-note{margin:0 16px;align-items:flex-start;padding:10px 12px;gap:8px}
+  .analysis-note svg{flex:none;margin-top:2px}
+  .analysis-task-card>.analysis-caption{margin:8px 16px 12px}
+  .analysis-task-table{min-width:700px}
+  .analysis-task-table th:first-child,.analysis-task-table td:first-child{padding-left:16px}
+  .analysis-row-actions{padding-right:12px!important}
+  .analysis-save-row{align-items:stretch;flex-direction:column;gap:8px}
+  .analysis-save-row .analysis-caption{text-align:left}
+  .analysis-save-row .button{width:100%}
+  .analysis-save-error{justify-self:stretch}
+  .analysis-result-card{padding:18px}
+  .analysis-source-card{padding:16px}
+  .analysis-source-detail summary{padding:10px 12px}
+  .analysis-source-count{flex:none}
+  .review-task{grid-template-columns:minmax(0,1fr);gap:10px}
+  .auth-main{min-height:100svh;padding:20px 16px}
+  .auth-card{width:100%;max-width:440px;padding:28px 22px;gap:12px}
+}
+
+@media(max-width:420px){
+  .main-content{padding:20px 12px 32px}
+  .sidebar{padding-right:12px;padding-left:12px}
+  .stats-grid{grid-template-columns:minmax(0,1fr);gap:8px}
+  .dashboard-stats{grid-template-columns:minmax(0,1fr)}
+  .dashboard-stats .stat-card{min-height:78px;padding:12px 14px}
+  .dashboard-stats .stat-icon{width:36px;height:36px}
+  .page-header>.button{max-width:100%;white-space:normal;text-align:center}
+  .meeting-detail-header{flex-wrap:wrap}
+  .meeting-detail-header>div{flex:1 1 100%}
+  .meeting-detail-header .meeting-delete-button{margin-left:auto}
+  .analysis-result-card{padding:16px}
+  .analysis-source-card{padding:14px}
+  .analysis-source-detail summary{align-items:flex-start;flex-wrap:wrap}
+  .analysis-source-count{margin-left:0}
+  .auth-card{padding:24px 18px}
+}

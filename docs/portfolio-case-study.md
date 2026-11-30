@@ -157,9 +157,9 @@ flowchart TB
 - 앱 코드, 화면, Supabase 마이그레이션과 API 구조는 이 작업 폴더에서 확인할 수 있다.
 - [GitHub 공개 저장소](https://github.com/jiheeyaaa/ai-work-assistant)에 앱 코드와 문서를 공개했다.
 - 공개 서비스: [ai-work-assistant-snowy.vercel.app](https://ai-work-assistant-snowy.vercel.app). 로그인은 Supabase Auth를 사용한다.
-- 주요 화면 캡처는 아직 추가되지 않았다.
+- 주요 화면의 실제 앱 캡처를 [`screenshots/`](screenshots/)에 포함했다.
 - 실제 사용자 인터뷰, 사용성 테스트, 정량 성과는 아직 확인되지 않았다. 따라서 시간 절감률이나 정확도 같은 수치는 제시하지 않는다.
-- 제출 전에는 주요 화면 캡처와 실제 사용성 검증 결과를 추가해야 한다.
+- 실제 서비스 화면 캡처와 실제 사용성 검증 결과는 후속 증거로 추가해야 한다.
 
 ## 기술 스택
 

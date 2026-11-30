@@ -31,7 +31,19 @@ AI 결과는 검토용 초안입니다. 사용자는 원문과 비교하고 결�
 
 ## 화면
 
-주요 화면 캡처는 공개용으로 정리한 뒤 `docs/screenshots/`에 추가할 예정입니다.
+아래 이미지는 주요 화면을 실제 앱에서 캡처한 이미지입니다.
+공개용 사본에서는 사이드바에 표시된 로그인 이메일을 가렸습니다.
+
+| 화면 | 앱 캡처 |
+| --- | --- |
+| 대시보드 | ![대시보드 실제 화면](docs/screenshots/dashboard.png) |
+| 업무 목록 | ![업무 목록 실제 화면](docs/screenshots/tasks.png) |
+| 새 회의 입력 | ![새 회의 입력 화면](docs/screenshots/new-meeting-empty.png) |
+| 메모·파일 첨부 | ![메모와 파일 첨부 화면](docs/screenshots/new-meeting.png) |
+| AI 분석 결과 | ![AI 분석 결과 화면](docs/screenshots/ai-analysis-result.png) |
+| 분석 결과의 업무 편집 | ![분석 결과의 업무 편집 화면](docs/screenshots/ai-analysis-result-tasks.png) |
+| 회의 상세 예시 1 | ![회의 상세 화면 예시 1](docs/screenshots/meeting-detail-example.png) |
+| 회의 상세 예시 2 | ![회의 상세 화면 예시 2](docs/screenshots/meeting-detail.png) |
 
 ## 기술 구조
 
@@ -113,5 +125,5 @@ AI는 회의 내용에서 요약, 결정사항, 업무 후보를 만듭니다. �
 
 - 주요 기능과 데이터 구조 구현 완료
 - 공개 데모: [ai-work-assistant-snowy.vercel.app](https://ai-work-assistant-snowy.vercel.app)
-- 공개용 화면 캡처와 실제 사용자 검증 결과는 추가 예정
+- 주요 화면의 실제 앱 캡처를 `docs/screenshots/`에 포함했다. 실제 사용자 검증 결과는 아직 없다.
 - 사용성 테스트나 정량 성과는 아직 확인되지 않아 수치를 기재하지 않음
