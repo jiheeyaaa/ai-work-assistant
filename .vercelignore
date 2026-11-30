@@ -1,0 +1,9 @@
+.env*
+outputs/
+AGENTS.md
+node_modules/
+.next/
+.git/
+.vercel/
+*.tsbuildinfo
+.DS_Store
