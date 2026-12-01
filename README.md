@@ -4,6 +4,10 @@
 
 **GitHub:** [jiheeyaaa/ai-work-assistant](https://github.com/jiheeyaaa/ai-work-assistant)
 
+## 지원 환경
+
+PC와 노트북 사용에 최적화되어 있습니다. 모바일에서는 표를 좌우로 스크롤해 확인할 수 있으며, 전체 기능은 데스크톱 화면에서 이용하는 것을 권장합니다.
+
 ## 서비스 흐름
 
 ```mermaid
